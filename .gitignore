@@ -1,0 +1,5 @@
+function.zip
+response.json
+__pycache__/
+*.pyc
+.env
