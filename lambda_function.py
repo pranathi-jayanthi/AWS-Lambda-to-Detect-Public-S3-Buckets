@@ -31,9 +31,7 @@ def lambda_handler(event, context):
 
     print("\n=== SECURITY REPORT ===")
     print(f"Total buckets: {len(buckets)}")
-    print(f"Public buckets: {len(public_buckets)}")
-    print(f"I made a local change to code !")
-    
+    print(f"Public buckets: {len(public_buckets)}")    
 
     return {
         'statusCode': 200,
